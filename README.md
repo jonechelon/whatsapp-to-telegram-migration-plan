@@ -1,6 +1,6 @@
 # WhatsApp to Telegram Migration Plan
 
-MiniPay (Opera) community intake moved from a WhatsApp-based flow to the Telegram verification and routing bot [@MPverification_bot](https://t.me/MPverification_bot). The earlier flow could reach people, but it was often imprecise and could not moderate or segment a large user base. Triage now runs on the bot, which routes users to eight regional communities and supports the MiniPay (Opera) ambassador network of 30,000.
+MiniPay (Opera) community intake moved from a WhatsApp-based flow to the Telegram verification and routing bot [@MP_verification_bot](https://t.me/MP_verification_bot). The earlier flow could reach people, but it was often imprecise and could not moderate or segment a large user base. Triage now runs on the bot, which routes users to eight regional communities and supports the MiniPay (Opera) ambassador network of 30,000.
 
 This document is a case study and playbook for that plan. It covers the problem, the constraints, the phased rollout, and the design choices behind the live intake path.
 
@@ -143,7 +143,7 @@ Bot detects the country from the calling code
 - No phone numbers stored. The bot uses the shared contact to detect a country, then keeps only the Telegram user ID and the country code. The trade-off is that the system cannot look a person up by phone number later.
 - Time-limited links with admin approval. The bot creates a 30-minute invite link that requires admin approval. The user taps Request to Join, and an admin approves the join request. The trade-off is that a user waits for an admin instead of joining at once.
 - A fallback form for unmapped countries. People whose calling code is not on the mapped list still have a path. The trade-off is that those cases leave the automatic route and need a separate review.
-- A bot account, not a personal user account. The intake runs as [@MPverification_bot](https://t.me/MPverification_bot), so the flow does not depend on one staff member's login. The trade-off is that the bot can only do what Telegram allows a bot to do.
+- A bot account, not a personal user account. The intake runs as [@MP_verification_bot](https://t.me/MP_verification_bot), so the flow does not depend on one staff member's login. The trade-off is that the bot can only do what Telegram allows a bot to do.
 - A free-tier host first. The first production deploy stayed on a free host so the funnel could go live quickly. The trade-off is weaker uptime guarantees, which the hardening work had to account for.
 
 ## Risks and how they were handled
@@ -157,7 +157,7 @@ Bot detects the country from the calling code
 
 ## Results
 
-Triage moved to [@MPverification_bot](https://t.me/MPverification_bot). The bot routes users to eight regional communities: Nigeria, Kenya, South Africa, Ghana, Indonesia, Brazil, Tanzania, and Uganda. The same intake supports the MiniPay (Opera) ambassador network of 30,000.
+Triage moved to [@MP_verification_bot](https://t.me/MP_verification_bot). The bot routes users to eight regional communities: Nigeria, Kenya, South Africa, Ghana, Indonesia, Brazil, Tanzania, and Uganda. The same intake supports the MiniPay (Opera) ambassador network of 30,000.
 
 ## How to reuse this plan
 
