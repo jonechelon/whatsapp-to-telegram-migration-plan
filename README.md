@@ -1,6 +1,6 @@
 # WhatsApp to Telegram Migration Plan
 
-MiniPay community intake moved from a WhatsApp-based flow to the Telegram verification and routing bot [@MPverification_bot](https://t.me/MPverification_bot). The earlier flow could reach people, but it was often imprecise and could not moderate or segment a large user base. Triage now runs on the bot, which routes users to eight regional communities and supports the MiniPay ambassador network of 30,000.
+MiniPay (Opera) community intake moved from a WhatsApp-based flow to the Telegram verification and routing bot [@MPverification_bot](https://t.me/MPverification_bot). The earlier flow could reach people, but it was often imprecise and could not moderate or segment a large user base. Triage now runs on the bot, which routes users to eight regional communities and supports the MiniPay (Opera) ambassador network of 30,000.
 
 This document is a case study and playbook for that plan. It covers the problem, the constraints, the phased rollout, and the design choices behind the live intake path.
 
@@ -157,7 +157,7 @@ Bot detects the country from the calling code
 
 ## Results
 
-Triage moved to [@MPverification_bot](https://t.me/MPverification_bot). The bot routes users to eight regional communities: Nigeria, Kenya, South Africa, Ghana, Indonesia, Brazil, Tanzania, and Uganda. The same intake supports the MiniPay ambassador network of 30,000.
+Triage moved to [@MPverification_bot](https://t.me/MPverification_bot). The bot routes users to eight regional communities: Nigeria, Kenya, South Africa, Ghana, Indonesia, Brazil, Tanzania, and Uganda. The same intake supports the MiniPay (Opera) ambassador network of 30,000.
 
 ## How to reuse this plan
 
@@ -177,7 +177,7 @@ Use this checklist when moving a community intake from one messaging platform to
 
 ## About the author
 
-jonechelon designed this migration plan for MiniPay community intake. The plan is documented here as a playbook for the same kind of move.
+jonechelon designed this migration plan for MiniPay (Opera) community intake. The plan is documented here as a playbook for the same kind of move.
 
 Profile: [https://github.com/jonechelon](https://github.com/jonechelon)  
 LinkedIn: https://linkedin.com/in/joncblock
